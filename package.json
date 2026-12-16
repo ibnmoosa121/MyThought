@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "predeploy": "npm run build",
+    "predeploy": "cross-env DEPLOY_TARGET=gh-pages npm run build",
     "deploy": "gh-pages -d dist",
     "build:daisyui": "cross-env NODE_ENV=production DEPLOY_TARGET=daisyui npm run build",
     "predeploy:daisyui": "npm run build:daisyui",

@@ -28,15 +28,14 @@ export default defineConfig({
       "@": path.resolve(realRoot, "./src"),
     },
   },
-  // Updated base path for GitHub Pages under the 'MyThought' repository
-  // For Vercel, we use root path '/'
-  base: process.env.VERCEL 
-    ? '/' 
-    : process.env.NODE_ENV === 'production'
-      ? process.env.DEPLOY_TARGET === 'daisyui'
-        ? '/MyThought/daisyui/'
-        : '/MyThought/'
-      : '/',
+  // Use root path '/' by default (Cloudflare Workers, Vercel, local preview).
+  // Only use '/MyThought/' subpaths when explicitly deploying to GitHub Pages.
+  base:
+    process.env.DEPLOY_TARGET === 'daisyui'
+      ? '/MyThought/daisyui/'
+      : process.env.DEPLOY_TARGET === 'gh-pages'
+        ? '/MyThought/'
+        : '/',
   build: {
     chunkSizeWarningLimit: 2500,
   }
