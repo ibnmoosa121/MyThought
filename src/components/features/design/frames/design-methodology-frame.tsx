@@ -9,22 +9,22 @@ const steps = [
     {
         num: "01",
         title: "Discovery",
-        desc: "Deep diving into project goals and market landscape."
+        desc: "Audit product goals, user needs, and existing constraints."
     },
     {
         num: "02",
         title: "Strategy",
-        desc: "Transforming insights into actionable design plans."
+        desc: "Turn research findings into wireframes, flows, and visual direction."
     },
     {
         num: "03",
         title: "Execution",
-        desc: "Bringing concepts to life through iterative design."
+        desc: "Build interactive prototypes and production design specs in short cycles."
     },
     {
         num: "04",
         title: "Launch",
-        desc: "Flawless implementation across all digital platforms."
+        desc: "Support engineering handoff and QA through production release."
     }
 ];
 
@@ -185,7 +185,7 @@ export const DesignMethodologyFrame = ({ palette }: { palette: DesignPalette }) 
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F59E0B] via-[#F43F5E] to-[#D946EF]">Process</span>
                         </h2>
                         <p className="text-zinc-400 text-[clamp(1rem,2vw,1.5rem)] leading-relaxed mb-8 md:mb-12 font-medium max-w-xl mx-auto lg:mx-0 tracking-tight">
-                            A systematic approach from vision to reality, ensuring quality and consistency at every stage of the creative journey.
+                            A four-stage design workflow from initial research through engineering handoff and launch.
                         </p>
                         <div className="w-24 h-2 bg-gradient-to-r from-[#F59E0B] to-[#F43F5E] rounded-full mx-auto lg:mx-0" />
                     </div>

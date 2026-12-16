@@ -10,28 +10,28 @@ const servicesData = [
     {
         id: "uiux",
         title: "UX/UI Design",
-        desc: "High-fidelity prototypes and precision interfaces.",
+        desc: "Interactive prototypes and production-ready product interfaces.",
         icon: Users,
         image: "https://images.unsplash.com/photo-1559028012-481c04fa702d?q=75&w=800&auto=format&fit=crop"
     },
     {
         id: "web",
         title: "Web Design",
-        desc: "Performance-first digital architecture.",
+        desc: "Fast, responsive websites and web applications.",
         icon: Layout,
         image: "https://images.unsplash.com/photo-1547658719-da2b51169166?q=75&w=800&auto=format&fit=crop"
     },
     {
         id: "brand",
         title: "Brand Identity",
-        desc: "Iconic visual systems and storytelling.",
+        desc: "Logos, typography, and consistent visual identity systems.",
         icon: Target,
         image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?q=75&w=800&auto=format&fit=crop"
     },
     {
         id: "motion",
         title: "Motion Graphics",
-        desc: "Fluid aesthetics and interactive flows.",
+        desc: "Interface transitions, product demos, and motion systems.",
         icon: Box,
         image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=75&w=800&auto=format&fit=crop"
     }
@@ -220,7 +220,7 @@ export const DesignServicesFrame = ({ palette }: { palette: DesignPalette }) => 
                         The <span style={{ backgroundClip: 'text', WebkitBackgroundClip: 'text', color: 'transparent', backgroundImage: `linear-gradient(to right, ${palette.colors[0]}, ${palette.colors[2]})` }}>Core</span>
                     </h2>
                     <p className="text-zinc-500 text-base md:text-sm font-medium tracking-tight border-l border-white/10 pl-4">
-                        Precise design execution meeting strategic business objectives.
+                        Clear product design and visual identity built around measurable goals.
                     </p>
                 </div>
 

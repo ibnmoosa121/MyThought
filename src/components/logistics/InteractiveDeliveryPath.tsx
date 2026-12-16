@@ -167,7 +167,7 @@ export const InteractiveDeliveryPath = ({ isVisible = true }: { isVisible?: bool
                                 animate={{ opacity: 1, y: 0 }}
                                 className="absolute -top-12 left-1/2 -translate-x-1/2 bg-cyan-500 text-slate-950 text-[10px] font-bold px-3 py-1 rounded-full whitespace-nowrap shadow-lg pointer-events-none"
                             >
-                                DRAG ME
+                                Drag
                             </motion.div>
                         </div>
                     </motion.div>

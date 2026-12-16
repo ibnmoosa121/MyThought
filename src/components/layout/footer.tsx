@@ -25,7 +25,7 @@ export const Footer: React.FC = () => {
               />
             </Link>
             <p className="text-white/70 leading-relaxed max-w-xs">
-              Pioneering the future of technology, business, and design. We turn visionary ideas into reality.
+              Software engineering, advisory, staffing, and operational delivery across the Middle East and GCC.
             </p>
             <div className="flex items-center gap-4">
               <a href="#" className="p-2 rounded-full bg-base-300 hover:bg-primary hover:text-white transition-all duration-300" aria-label="Twitter">

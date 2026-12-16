@@ -46,12 +46,12 @@ export const DesignExpertiseFrame = () => {
     const gridRef = useRef<HTMLDivElement>(null);
 
     const expertise = [
-        { title: "Design Systems", icon: Layout, desc: "Scalable visual languages" },
-        { title: "User Research", icon: Search, desc: "Data-driven insights" },
-        { title: "User-Centered", icon: Users, desc: "Human-first approach" },
-        { title: "Mobile-First", icon: Smartphone, desc: "Optimal cross-device experience" },
-        { title: "DesignOps", icon: Zap, desc: "Streamlined workflows" },
-        { title: "Brand Voice", icon: Megaphone, desc: "Compelling narratives" }
+        { title: "Design Systems", icon: Layout, desc: "Reusable component libraries" },
+        { title: "User Research", icon: Search, desc: "Usability testing and interviews" },
+        { title: "User-Centered", icon: Users, desc: "Built around real user tasks" },
+        { title: "Mobile-First", icon: Smartphone, desc: "Responsive across screen sizes" },
+        { title: "DesignOps", icon: Zap, desc: "Shared handoff and tooling" },
+        { title: "Brand Voice", icon: Megaphone, desc: "Clear, consistent copy" }
     ];
 
     useLayoutEffect(() => {
@@ -125,7 +125,7 @@ export const DesignExpertiseFrame = () => {
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#D946EF] to-[#F43F5E]">Expertise</span>
                     </h2>
                     <p className="text-zinc-200 text-[clamp(1rem,2vw,1.5rem)] max-w-xl leading-relaxed font-medium tracking-tight">
-                        Our specialized knowledge ensures consistent and scalable design solutions from simple prototypes to complex enterprise ecosystems.
+                        Consistent design execution across early prototypes, multi-platform apps, and enterprise product suites.
                     </p>
                 </div>
 

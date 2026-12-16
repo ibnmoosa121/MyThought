@@ -68,7 +68,7 @@ export const services: Record<ServiceKey, ServiceContent> = {
   talent: {
     key: 'talent',
     title: 'Talent & Staffing',
-    subtitle: 'Connecting you with elite professionals across tech, logistics, and retail',
+    subtitle: 'Vetted professionals and operational teams across tech, logistics, and retail',
     bullets: [
       'Omni-Sector Staffing',
       'Last-Mile & Fleet Recruitment',
@@ -114,7 +114,7 @@ export const services: Record<ServiceKey, ServiceContent> = {
   ventures: {
     key: 'ventures',
     title: 'Ventures & Innovation',
-    subtitle: 'Investing in and building the next generation of startups',
+    subtitle: 'Early-stage capital, product co-building, and market distribution for startups',
     bullets: [
       'Early-stage capital and strategic support',
       'Technical co-founder and product incubation',
@@ -137,7 +137,7 @@ export const services: Record<ServiceKey, ServiceContent> = {
   fintech: {
     key: 'fintech',
     title: 'FinTech & Banking',
-    subtitle: 'RegTech, Payments, and AI-driven financial products',
+    subtitle: 'Payments, compliance systems, and financial ledgers',
     bullets: [
       'Payment orchestration and compliance (PCI, AML)',
       'Ledger and reconciliation systems',
@@ -160,7 +160,7 @@ export const services: Record<ServiceKey, ServiceContent> = {
   'ai-analytics': {
     key: 'ai-analytics',
     title: 'AI & Data Analytics',
-    subtitle: 'Harnessing data and AI to drive intelligent decision-making',
+    subtitle: 'Data pipelines, machine learning models, and enterprise reporting',
     bullets: [
       'Machine Learning & Predictive Modeling',
       'Natural Language Processing (NLP)',
@@ -183,7 +183,7 @@ export const services: Record<ServiceKey, ServiceContent> = {
   logistics: {
     key: 'logistics',
     title: 'Logistics & Fleet',
-    subtitle: 'Logistics and fleet management through immersive tracking',
+    subtitle: 'International freight forwarding, customs clearance, and fleet tracking',
     bullets: [
       'Real-time Vessel Tracking & Status',
       'Automated Customs Clearance & Compliance',

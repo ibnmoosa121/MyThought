@@ -6,29 +6,29 @@ import { Calendar, User, Tag, ArrowUpRight } from 'lucide-react';
 const blogPosts = [
     {
         id: 1,
-        title: 'The Future of AI in Business',
-        excerpt: 'Exploring how artificial intelligence is transforming modern business operations and decision-making processes.',
-        date: 'June 15, 2023',
-        author: 'Jane Smith',
-        category: 'Technology',
+        title: 'Deploying Enterprise RAG Over Internal Documents',
+        excerpt: 'Practical patterns for Arabic and English document extraction, retrieval evaluation, and data access controls.',
+        date: 'October 14, 2026',
+        author: 'Stebup Engineering',
+        category: 'AI & Data',
         image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?q=75&w=800&auto=format&fit=crop'
     },
     {
         id: 2,
-        title: 'Sustainable Design Practices',
-        excerpt: 'How implementing eco-friendly design principles can benefit both your brand and the environment.',
-        date: 'May 22, 2023',
-        author: 'Mark Johnson',
+        title: 'Building Maintainable Design Systems Across Teams',
+        excerpt: 'How shared component libraries and clear handoff specs reduce UI regressions across web and mobile apps.',
+        date: 'September 28, 2026',
+        author: 'Stebup Design',
         category: 'Design',
         image: 'https://images.unsplash.com/photo-1586717791821-3f44a563eb4c?q=75&w=800&auto=format&fit=crop'
     },
     {
         id: 3,
-        title: 'Effective Business Strategies for 2023',
-        excerpt: 'Key insights and approaches to help your business thrive in the current economic landscape.',
-        date: 'April 10, 2023',
-        author: 'Sarah Williams',
-        category: 'Business',
+        title: 'Structuring Market Entry Across KSA and the UAE',
+        excerpt: 'Licensing, local compliance, and operational hiring checklists for companies expanding into Gulf markets.',
+        date: 'August 19, 2026',
+        author: 'Stebup Advisory',
+        category: 'Consultancy',
         image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=75&w=800&auto=format&fit=crop'
     }
 ];
@@ -58,28 +58,28 @@ export const BlogGrid = () => {
                         <div className="p-12 md:p-20 flex flex-col justify-center gap-8">
                             <div className="flex items-center gap-4">
                                 <span className="px-4 py-2 rounded-full bg-white text-black text-[10px] font-black uppercase tracking-widest">Featured</span>
-                                <span className="text-[10px] font-black uppercase tracking-widest text-white/40">Market Transformation</span>
+                                <span className="text-[10px] font-black uppercase tracking-widest text-white/40">Systems Architecture</span>
                             </div>
                             <h2 className="text-4xl md:text-6xl font-black text-white italic uppercase tracking-tighter leading-none">
-                                Digital Transformation <br />
-                                <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-500">In 2024</span>
+                                Modernizing Enterprise <br />
+                                <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-500">Systems</span>
                             </h2>
                             <p className="text-zinc-400 text-lg leading-relaxed max-w-xl">
-                                A comprehensive blueprint for navigating the volatile digital landscape and implementing high-impact evolution strategies.
+                                A practical guide to phasing out legacy software, automating deployments, and keeping operations running during migration.
                             </p>
                             <div className="flex items-center gap-10">
                                 <div className="flex items-center gap-2 text-xs font-bold text-white/30 uppercase tracking-widest">
                                     <Calendar size={14} className="text-white/50" />
-                                    <span>July 3, 2024</span>
+                                    <span>November 4, 2026</span>
                                 </div>
                                 <div className="flex items-center gap-2 text-xs font-bold text-white/30 uppercase tracking-widest">
                                     <User size={14} className="text-white/50" />
-                                    <span>Alex Johnson</span>
+                                    <span>Stebup Editorial</span>
                                 </div>
                             </div>
                             <div>
                                 <button className="inline-flex items-center gap-3 text-white font-black uppercase italic tracking-[0.2em] group/btn">
-                                    Read Analysis
+                                    Read Article
                                     <ArrowUpRight className="group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1 transition-transform" />
                                 </button>
                             </div>
@@ -140,16 +140,16 @@ export const BlogGrid = () => {
 
                     <div className="relative z-10 max-w-4xl mx-auto text-center space-y-12">
                         <div className="space-y-4">
-                            <h2 className="text-4xl md:text-7xl font-black text-white italic uppercase tracking-tighter">Join the Collective</h2>
+                            <h2 className="text-4xl md:text-7xl font-black text-white italic uppercase tracking-tighter">Monthly Briefing</h2>
                             <p className="text-zinc-500 text-lg md:text-xl">
-                                Get our curated briefings delivered to your encryption layer.
+                                Receive engineering notes and regional market updates by email.
                             </p>
                         </div>
 
                         <div className="flex flex-col md:flex-row gap-4 items-center max-w-2xl mx-auto">
                             <input
                                 type="email"
-                                placeholder="ACCESS@ENCRYPTION.COM"
+                                placeholder="name@company.com"
                                 className="w-full bg-black/50 border border-white/10 px-8 py-5 rounded-full text-white placeholder:text-white/20 focus:outline-none focus:border-white transition-all text-xs font-black uppercase tracking-widest"
                             />
                             <button className="w-full md:w-auto px-12 py-5 bg-white text-black font-black uppercase italic tracking-widest rounded-full hover:scale-105 transition-transform">

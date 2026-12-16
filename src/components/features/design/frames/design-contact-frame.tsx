@@ -64,7 +64,7 @@ export const DesignContactFrame = () => {
                         Together
                     </h2>
                     <p className="text-zinc-300 text-[clamp(1rem,2vw,1.75rem)] font-medium max-w-xl leading-relaxed tracking-tight">
-                        Have a vision? We have the expertise to bring it to life with precision and creative flair.
+                        Planning a product redesign, brand system, or new interface? Tell us what you are building.
                     </p>
                 </div>
 

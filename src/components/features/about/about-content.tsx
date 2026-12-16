@@ -9,26 +9,26 @@ import InteractiveOrbitalHub from "../../ui/interactive-orbital-hub";
 
 const stats = [
     { label: "Regional Presence", value: "Middle East", icon: MapPin, sub: "Operating Across the Gulf" },
-    { label: "Expert Divisions", value: "7+", icon: Layers, sub: "Comprehensive Solutions" },
-    { label: "Vision Alignment", value: "2030", icon: Target, sub: "Thriving Innovations" },
+    { label: "Practice Areas", value: "7+", icon: Layers, sub: "Engineering to Operations" },
+    { label: "Vision Alignment", value: "2030", icon: Target, sub: "Regional Programs" },
 ];
 
 const values = [
     {
-        title: "Digital Transformation",
-        desc: "Empowering businesses across the Gulf with cutting-edge software, AI, and fintech solutions.",
+        title: "Software & Systems",
+        desc: "Building custom software, data platforms, and financial systems for businesses across the Gulf.",
         icon: Zap,
         color: "from-blue-500/20 to-blue-900/40"
     },
     {
         title: "Strategic Consultancy",
-        desc: "Guiding organizations through complex challenges to align with the Kingdom's ambitious growth.",
+        desc: "Advising organizations on market entry, compliance, and operations aligned with the Kingdom's growth priorities.",
         icon: Briefcase,
         color: "from-emerald-500/20 to-emerald-900/40"
     },
     {
-        title: "Ventures & Innovation",
-        desc: "Pioneering the future by investing in AI, analytics, and transformative design experiences.",
+        title: "Ventures & Design",
+        desc: "Backing early-stage teams with capital, analytics, and product design built for commercial scale.",
         icon: Globe,
         color: "from-purple-500/20 to-purple-900/40"
     }
@@ -37,21 +37,21 @@ const values = [
 const sections = [
     { 
         name: "Software & AI", 
-        role: "Digital Engineering", 
+        role: "Software Engineering", 
         image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=75&w=800&auto=format&fit=crop", // Code Editor
-        caption: "Building Robust Systems"
+        caption: "Production Systems"
     },
     { 
         name: "Fintech & Ventures", 
-        role: "Financial Innovation", 
+        role: "Financial Systems", 
         image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=75&w=800&auto=format&fit=crop", // Fintech Chart
-        caption: "Empowering Economies"
+        caption: "Payments & Ventures"
     },
     { 
         name: "Consultancy & Design", 
-        role: "Strategic Execution", 
+        role: "Advisory & Design", 
         image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=75&w=800&auto=format&fit=crop", // Strategy workspace
-        caption: "Crafting Experiences"
+        caption: "Research & Product Design"
     }
 ];
 
@@ -72,15 +72,15 @@ export const AboutContent = () => {
                         className="space-y-8"
                     >
                         <ScrollRevealText 
-                            text="Our Trajectory" 
+                            text="Who We Are" 
                             className="text-5xl md:text-7xl font-black text-white italic uppercase tracking-tighter leading-none"
                         />
                         <div className="space-y-6 text-zinc-400 text-lg md:text-xl leading-relaxed max-w-xl">
                             <p>
-                                With an active presence across the <span className="text-white">Middle East and GCC</span>, Stebup emerged from a singular vision: to dismantle the status quo of digital delivery across the Gulf region.
+                                Operating across the <span className="text-white">Middle East and GCC</span>, Stebup was founded to deliver reliable software and hands-on operational execution across the Gulf region.
                             </p>
                             <p>
-                                Today, we operate as a multi-disciplinary powerhouse covering <span className="text-white">software development, AI analytics, fintech, design,</span> and <span className="text-white">strategic consultancy</span>. We thrive on bridging the gap between ambitious regional goals—like <span className="text-white">Vision 2030</span>—and market-dominating reality.
+                                Today, our teams cover <span className="text-white">software development, AI analytics, fintech, design,</span> and <span className="text-white">strategic consultancy</span>—helping organizations deliver on regional programs like <span className="text-white">Vision 2030</span> with practical execution.
                             </p>
                         </div>
                     </motion.div>
@@ -113,9 +113,9 @@ export const AboutContent = () => {
                 {/* Values Section */}
                 <div className="space-y-24 mb-44">
                     <div className="text-center space-y-4">
-                        <span className="text-xs font-black uppercase tracking-[0.4em] text-white/40">Our Thrust</span>
+                        <span className="text-xs font-black uppercase tracking-[0.4em] text-white/40">What We Focus On</span>
                         <ScrollRevealText
-                            text="What We Thrive To Do"
+                            text="Core Focus Areas"
                             className="text-4xl md:text-6xl lg:text-8xl font-black text-white italic uppercase tracking-tighter leading-[0.9]"
                         />
                     </div>
@@ -153,7 +153,7 @@ export const AboutContent = () => {
                                     <div className="mt-auto pt-8 flex items-center gap-4 text-white/30 text-[10px] font-black uppercase tracking-widest">
                                         <span>Gulf Wide</span>
                                         <div className="h-px flex-1 bg-white/10 group-hover:bg-white/30 transition-colors" />
-                                        <span className="group-hover:text-white transition-colors duration-300">Verified</span>
+                                        <span className="group-hover:text-white transition-colors duration-300">Active</span>
                                     </div>
                                 </div>
                             </motion.div>
@@ -164,10 +164,10 @@ export const AboutContent = () => {
                 {/* Sections Overview with Tilted Cards */}
                 <div className="space-y-24 mb-44">
                     <div className="text-center space-y-4">
-                        <span className="text-xs font-black uppercase tracking-[0.4em] text-white/40">Our Ecosystem</span>
+                        <span className="text-xs font-black uppercase tracking-[0.4em] text-white/40">Practice Areas</span>
                         <h2 className="text-4xl md:text-7xl font-black text-white italic uppercase tracking-tighter leading-none">
-                            Comprehensive <br />
-                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-zinc-200 to-zinc-600">Solutions</span>
+                            Core <br />
+                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-zinc-200 to-zinc-600">Practices</span>
                         </h2>
                     </div>
 
@@ -233,7 +233,7 @@ export const AboutContent = () => {
                                 </h2>
                             </div>
                             <p className="text-zinc-400 text-base md:text-lg leading-relaxed max-w-xl">
-                                Positioned across key commercial markets in the Middle East, our network connects global talent with local insights. We operate at the vibrant intersection of culture and technology to deliver transformative digital solutions across the Gulf.
+                                Operating across key commercial markets in the Middle East, our teams pair technical delivery with local market knowledge to support software and operations across the Gulf.
                             </p>
                             <div className="pt-4 flex flex-wrap gap-3">
                                 <span className="px-4 py-2 rounded-full bg-white/5 border border-white/10 text-[10px] text-white font-black uppercase tracking-widest hover:bg-white/10 hover:border-white/20 transition-all duration-300 cursor-default">

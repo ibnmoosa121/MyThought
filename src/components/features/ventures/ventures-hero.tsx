@@ -50,12 +50,6 @@ export const VenturesHero = () => {
                         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                         className="lg:col-span-7 space-y-6 text-left"
                     >
-                        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-amber-500">
-                            <span>STEBUP VENTURES</span>
-                            <span className="text-zinc-600">//</span>
-                            <span className="text-zinc-400">STUDIO &amp; CAPITAL</span>
-                        </div>
-
                         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-white leading-[1.06] tracking-tight">
                             We build and back{" "}
                             <span className="text-amber-500">regional ventures</span>

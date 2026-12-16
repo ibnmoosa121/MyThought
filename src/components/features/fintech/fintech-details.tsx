@@ -52,7 +52,7 @@ export const FintechDetails = () => {
                 <div className="container mx-auto max-w-6xl">
                     <div className="max-w-3xl mb-14">
                         <span className="text-teal-400 font-mono text-xs mb-3 block">
-                            01 // Core capabilities
+                            01 · Core capabilities
                         </span>
                         <h2 className="text-3xl md:text-5xl font-semibold tracking-tight leading-tight">
                             Financial systems{" "}
@@ -114,7 +114,7 @@ export const FintechDetails = () => {
                 <div className="container mx-auto max-w-6xl">
                     <div className="text-center mb-16">
                         <span className="text-teal-400 font-mono text-xs mb-3 block">
-                            02 // Implementation
+                            02 · Implementation
                         </span>
                         <h2 className="text-3xl md:text-4xl font-semibold text-white tracking-tight">
                             Delivery roadmap

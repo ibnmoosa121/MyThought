@@ -121,7 +121,7 @@ const regions: RegionData[] = [
     {
         id: "indonesia",
         name: "Jakarta",
-        fullName: "SEA Digital Powerhouse",
+        fullName: "Indonesia / SE Asia",
         color: "from-emerald-700/20 to-emerald-950/40",
         accent: "#059669",
         location: { lat: -6.2088, lng: 106.8456 }, // Jakarta
@@ -129,7 +129,7 @@ const regions: RegionData[] = [
         sectors: ["E-commerce", "Agri-Tech", "Maritime", "Natural Resources"],
         opportunitySlot: {
             title: "Digital Economy",
-            desc: "Jakarta is the fastest growing unicorn hub in SE Asia.",
+            desc: "Commercial expansion and digital infrastructure across Southeast Asia's largest consumer market.",
             icon: TrendingUp
         },
         compliance: 88,
@@ -308,7 +308,7 @@ export const GatewayNavigator = () => {
                                     <div className="relative z-10 flex-1">
                                         <div className="flex items-center gap-2.5 text-zinc-400 mb-2">
                                             <Globe2 size={16} />
-                                            <span className="text-xs font-mono">Cross-Border Synergy</span>
+                                            <span className="text-xs font-mono">Cross-Border Delivery</span>
                                         </div>
                                         <p className="text-base md:text-lg text-white font-medium leading-snug max-w-3xl">
                                             {activeRegion.synergy}

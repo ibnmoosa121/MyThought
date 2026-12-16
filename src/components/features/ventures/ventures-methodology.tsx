@@ -79,7 +79,7 @@ export const VenturesMethodology = () => {
             <div className="container mx-auto px-6 max-w-6xl">
                 <div className="text-center max-w-2xl mx-auto mb-16 md:mb-24">
                     <span className="text-amber-500 font-mono text-xs mb-3 block">
-                        02 // Venture lifecycle
+                        02 · Venture lifecycle
                     </span>
                     <h2 className="text-3xl md:text-5xl font-semibold text-white tracking-tight leading-tight mb-4">
                         From concept to{" "}

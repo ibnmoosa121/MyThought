@@ -1,7 +1,7 @@
 {
     "company": {
         "name": "Stebup",
-        "mission": "Bridging vision and execution through elite technology and strategic consultancy.",
+        "mission": "Software engineering, technical consultancy, staffing, and operational delivery.",
         "experience": "25+ years of global expertise in technical and project management.",
         "presence": [
             "Dubai",
@@ -12,7 +12,7 @@
         "founder_focus": [
             "Web Development",
             "AI",
-            "High-Tech Solutions"
+            "Enterprise Systems"
         ]
     },
     "services": [
@@ -25,7 +25,7 @@
                 "AI/ML pipelines and data platforms",
                 "Security, compliance, and observability"
             ],
-            "focus": "Building high-performance, scalable tech stacks for modern enterprises."
+            "focus": "Building maintainable, reliable software systems for enterprise teams."
         },
         {
             "name": "Consultancy",
@@ -40,7 +40,7 @@
         },
         {
             "name": "Talent & Staffing",
-            "description": "Connecting you with top-tier talent to build high-performing teams.",
+            "description": "Recruiting and placing vetted technical and operational teams.",
             "capabilities": [
                 "Executive Search",
                 "Team Augmentation",
@@ -58,22 +58,22 @@
                 "Creative content production pipelines",
                 "Performance marketing and analytics"
             ],
-            "focus": "Combining aesthetic excellence with conversion-driven data."
+            "focus": "Combining usable interface design with measurable product performance."
         },
         {
             "name": "Ventures",
-            "description": "Investing in and building the next generation of startups.",
+            "description": "Early-stage capital, product co-building, and go-to-market support for startups.",
             "capabilities": [
                 "Early-stage capital and strategic support",
                 "Technical co-founder and product incubation",
                 "Access to global network of partners",
                 "Go-to-market acceleration"
             ],
-            "focus": "Scaling innovative ideas from concept to operational assets."
+            "focus": "Taking early product concepts through engineering to commercial launch."
         },
         {
             "name": "FinTech",
-            "description": "RegTech, Payments, and AI-driven financial products.",
+            "description": "Payment systems, compliance workflows, and financial ledgers.",
             "capabilities": [
                 "Payment orchestration and compliance (PCI, AML)",
                 "Ledger and reconciliation systems",
@@ -84,14 +84,14 @@
         },
         {
             "name": "AI & Data Analytics",
-            "description": "Harnessing data and AI to drive intelligent decision-making.",
+            "description": "Data engineering, machine learning, and enterprise analytics.",
             "capabilities": [
                 "Machine Learning & Predictive Modeling",
                 "Natural Language Processing (NLP)",
                 "Data Visualization & Business Intelligence",
                 "AI Strategy & Implementation"
             ],
-            "focus": "Transforming raw data into actionable intelligence via custom neural networks."
+            "focus": "Turning operational data into reliable reporting, forecasting, and automation."
         }
     ],
     "contacts": {
@@ -101,6 +101,6 @@
             "Jakarta",
             "Trivandrum"
         ],
-        "cta": "Start a project with us to experience elite technical engineering."
+        "cta": "Start a project with our engineering and advisory teams."
     }
 }

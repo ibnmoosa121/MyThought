@@ -398,11 +398,6 @@ export default function InteractiveOrbitalHub({ width = 340, height = 340, class
       context.lineTo(width / 2, height - 20)
       context.stroke()
 
-      // Tech details text overlay
-      context.fillStyle = "rgba(52, 211, 153, 0.35)" // Emerald accent text
-      context.font = "8px monospace"
-      context.fillText("MIDDLE EAST // REGIONAL RADAR", 24, 30)
-
       animationFrameId = requestAnimationFrame(render)
     }
 

@@ -45,15 +45,9 @@ const CtaSection: React.FC<CtaSectionProps> = ({ from = 'default' }) => {
 
       <div className="container mx-auto px-6 relative z-10 text-center">
         <div className="max-w-4xl mx-auto space-y-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-zinc-400 mb-2">
-            <span>ENGAGEMENT</span>
-            <span className="text-zinc-600">//</span>
-            <span>REGIONAL PARTNERSHIPS</span>
-          </div>
-
           <div className="space-y-2 py-8 -mx-[5vw] w-[110vw] overflow-hidden">
             <ScrollVelocity
-              text="Engineering Digital Advantage •"
+              text="Custom Software • Operational Delivery •"
               velocity={-0.3}
               className="text-white text-3xl md:text-5xl font-semibold tracking-tight"
             />
@@ -65,7 +59,7 @@ const CtaSection: React.FC<CtaSectionProps> = ({ from = 'default' }) => {
           </div>
 
           <p className="text-base md:text-lg text-zinc-400 max-w-xl mx-auto leading-relaxed">
-            Partner with Stebup to architect, engineer, and scale custom digital operations across Saudi Arabia and the broader Gulf.
+            Work with Stebup to build software, data systems, and regional operations across Saudi Arabia and the broader Gulf.
           </p>
 
           <div ref={buttonsRef} className="pt-6 flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -74,7 +68,7 @@ const CtaSection: React.FC<CtaSectionProps> = ({ from = 'default' }) => {
               state={{ from }}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white text-black font-medium text-sm hover:bg-zinc-200 transition-colors duration-150"
             >
-              <span>Initiate Project Consultation</span>
+              <span>Start a project</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
 
@@ -83,7 +77,7 @@ const CtaSection: React.FC<CtaSectionProps> = ({ from = 'default' }) => {
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-white/15 bg-white/5 text-zinc-300 font-medium text-sm hover:bg-white/10 hover:text-white transition-colors duration-150"
             >
               <Layers className="w-4 h-4" />
-              <span>View Client Portfolio</span>
+              <span>View portfolio</span>
             </a>
           </div>
         </div>

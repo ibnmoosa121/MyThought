@@ -169,7 +169,7 @@ export const DesignHeroFrame = ({ palette }: { palette: DesignPalette }) => {
                     ref={textRef}
                     className="mt-8 md:mt-12 text-[clamp(1rem,2.5vw,1.75rem)] text-zinc-400 max-w-3xl mx-auto font-medium tracking-tight leading-relaxed px-2 md:px-6"
                 >
-                    Crafting distinctive brand identities and user-centric digital experiences that redefine industry standards and elevate business potential.
+                    Brand identities, product interfaces, and design systems built for clarity and everyday use.
                 </p>
             </div>
 

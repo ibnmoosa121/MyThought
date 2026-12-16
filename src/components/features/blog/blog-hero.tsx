@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import { WavyBackground } from "../../ui/wavy-background";
-import { Coffee } from "lucide-react";
 
 export const BlogHero = () => {
     return (
@@ -19,21 +18,12 @@ export const BlogHero = () => {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8 }}
                 >
-                    <motion.div
-                        initial={{ opacity: 0, scale: 0.8 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-xs font-black uppercase tracking-[0.3em] mb-12"
-                    >
-                        <Coffee size={14} />
-                        Thought Laboratory
-                    </motion.div>
-
                     <h1 className="text-6xl md:text-9xl lg:text-[10rem] font-black text-white leading-[0.8] tracking-[-0.05em] uppercase italic mb-8">
                         The <span className="text-transparent bg-clip-text bg-gradient-to-r from-zinc-200 via-zinc-500 to-zinc-200">Journal</span>
                     </h1>
 
                     <p className="text-zinc-400 text-lg md:text-2xl font-medium max-w-3xl mx-auto leading-relaxed mb-12">
-                        Insights, blueprints, and <span className="text-white">strategic revelations</span> from the front lines of digital evolution.
+                        Engineering notes, regional market briefs, and <span className="text-white">practical guides</span> from our delivery teams.
                     </p>
                 </motion.div>
             </div>

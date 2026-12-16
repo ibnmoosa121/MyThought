@@ -85,11 +85,6 @@ export const ContactForm = () => {
                             whileInView={{ opacity: 1, x: 0 }}
                             className="space-y-4"
                         >
-                            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-zinc-400">
-                                <span>CONSULTATION</span>
-                                <span className="text-zinc-600">//</span>
-                                <span>INQUIRY FORM</span>
-                            </div>
                             <h2 className="text-3xl md:text-5xl font-semibold text-white tracking-tight">
                                 Start a conversation
                             </h2>
@@ -101,7 +96,7 @@ export const ContactForm = () => {
                         <div className="space-y-4 pt-2">
                             {[
                                 { icon: Mail, label: "Direct Email", val: "hello@stebup.com" },
-                                { icon: Phone, label: "Direct Phone", val: "+966 (12) 000-1234" },
+                                { icon: Phone, label: "Direct Phone", val: "+966 564008986" },
                                 { icon: MapPin, label: "Regional Presence", val: "Middle East & GCC" }
                             ].map((item, i) => (
                                 <motion.div
@@ -262,7 +257,7 @@ export const ContactForm = () => {
                                                     value={form.message}
                                                     onChange={onChange}
                                                     onBlur={() => handleBlur('message')}
-                                                    placeholder="Brief overview of goals, scope, and timeline..."
+                                                    placeholder="Goals, scope, and timeline"
                                                     className={cn(
                                                         "w-full bg-zinc-900 border border-white/10 rounded-lg p-3.5 h-32 text-sm text-white focus:outline-none focus:border-white/30 transition-colors placeholder:text-zinc-600 resize-none",
                                                         touched.message && errors.message && "border-red-500/50"

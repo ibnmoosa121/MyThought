@@ -8,7 +8,7 @@ const caseStudies = [
     {
         brand: "Stripe",
         logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Stripe_Logo%2C_revised_2016.svg/2560px-Stripe_Logo%2C_revised_2016.svg.png",
-        title: "Next-Gen Payment Infrastructure",
+        title: "Modular Payment Infrastructure",
         description: "Scaling financial operations with modular architecture and high-availability systems to support millions of transactions per second.",
         image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=75&w=1200&auto=format&fit=crop",
         themeColor: "#635bff"
@@ -34,10 +34,10 @@ export const SoftwareCaseStudies = () => {
                         whileInView={{ opacity: 1, y: 0 }}
                         className="text-4xl md:text-5xl font-bold text-white uppercase italic tracking-tighter"
                     >
-                        Success stories unveiled
+                        Selected client work
                     </motion.h2>
                     <p className="mt-6 text-zinc-400 max-w-2xl mx-auto text-lg">
-                        Discover how we've helped businesses unlock their full potential and achieve their strategic goals through technology.
+                        Examples of production systems we built with enterprise engineering teams.
                     </p>
                 </div>
 

@@ -12,7 +12,7 @@ export const VenturesFooter = () => {
                 <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-10 bg-zinc-950 border border-white/10 p-8 md:p-14 rounded-2xl">
                     <div className="max-w-xl space-y-4">
                         <span className="text-xs font-mono text-amber-500 block">
-                            03 // Partner with us
+                            03 · Partner with us
                         </span>
                         <h2 className="text-3xl md:text-5xl font-semibold text-white tracking-tight leading-tight">
                             Building a venture for the{" "}

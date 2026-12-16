@@ -107,7 +107,7 @@ export const TalentProcess = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             className="text-zinc-500 font-mono text-xs mb-3 block"
                         >
-                            02 // Deployment flow
+                            02 · Deployment flow
                         </motion.span>
                         <h2 className="text-3xl md:text-5xl font-semibold text-zinc-950 tracking-tight leading-tight">
                             Workforce{" "}

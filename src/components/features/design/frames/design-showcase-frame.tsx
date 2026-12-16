@@ -220,7 +220,7 @@ export const DesignShowcaseFrame = () => {
                                     Brand Strategy
                                 </div>
                                 <div className="flex-1 px-8 py-4 rounded-2xl font-black text-black bg-[#F59E0B] text-xl md:text-2xl uppercase italic tracking-tighter shadow-2xl shadow-[#F59E0B]/20 flex items-center justify-center rotate-1">
-                                    Visual Storytelling
+                                    Visual Systems
                                 </div>
                             </div>
                         </div>
@@ -236,7 +236,7 @@ export const DesignShowcaseFrame = () => {
                             </div>
                         </h2>
                         <p className="showcase-content-0 text-zinc-500 text-lg md:text-2xl font-medium max-w-2xl mt-8 md:mt-12 leading-relaxed">
-                            Crafting identities that resonate and endure in a crowded digital landscape.
+                            Cohesive brand identities built to work across products, print, and digital channels.
                         </p>
                     </div>
 

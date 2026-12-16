@@ -32,12 +32,12 @@ const PortfolioPage = () => {
                     </div>
                     
                     <h1 className="text-6xl md:text-8xl font-black italic leading-[0.8] tracking-tighter uppercase">
-                        Curating <br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-zinc-200 via-zinc-500 to-zinc-200">Vision</span>
+                        Selected <br />
+                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-zinc-200 via-zinc-500 to-zinc-200">Work</span>
                     </h1>
 
                     <p className="text-zinc-500 text-lg md:text-xl font-medium leading-relaxed max-w-xl mx-auto">
-                        We are collecting all our projects to display here. Our team is hand-picking the most impactful engineering, design, and strategic case studies to showcase our standard of excellence.
+                        We are compiling recent engineering, design, and advisory case studies to publish here.
                     </p>
 
                     <motion.div 
@@ -48,16 +48,13 @@ const PortfolioPage = () => {
                     >
                         <Link to="/" className="inline-flex items-center gap-3 text-[10px] font-black uppercase tracking-widest text-white/40 hover:text-white transition-colors group">
                             <ArrowLeft size={14} className="group-hover:-translate-x-1 transition-transform" />
-                            Return to HQ
+                            Back to Home
                         </Link>
                     </motion.div>
                 </motion.div>
             </div>
 
             {/* Tech Accents */}
-            <div className="absolute bottom-10 left-10 text-[8px] font-sans font-black uppercase tracking-[0.5em] text-white/10 hidden md:block">
-                Portfolio Node // Pending Sync
-            </div>
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150vw] h-[150vw] bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.01)_0%,transparent_70%)] pointer-events-none" />
         </main>
     );

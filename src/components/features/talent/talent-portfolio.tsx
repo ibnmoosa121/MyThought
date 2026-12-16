@@ -64,7 +64,7 @@ export const TalentPortfolio = () => {
                     className="max-w-3xl mb-14"
                 >
                     <span className="text-zinc-500 font-mono text-xs mb-3 block">
-                        01 // Core practices
+                        01 · Core practices
                     </span>
                     <h2 className="text-3xl md:text-5xl font-semibold text-zinc-950 tracking-tight leading-tight">
                         Strategic{" "}

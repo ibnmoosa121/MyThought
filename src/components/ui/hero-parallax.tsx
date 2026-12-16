@@ -145,25 +145,20 @@ import { ScrollRevealText } from "./scroll-reveal-text";
 export const Header = () => {
   return (
     <div className="max-w-xl md:max-w-7xl relative mx-auto pt-32 pb-6 md:pt-40 md:pb-24 px-6 md:px-4 w-full left-0 top-0 z-20 flex flex-col items-start text-left">
-      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-zinc-400 mb-6 tracking-wide">
-        <span>GCC STUDIO</span>
-        <span className="text-zinc-600">//</span>
-        <span>ENGINEERING & ADVISORY</span>
-      </div>
       <ScrollRevealText
-        text="Digital systems and"
+        text="Software systems and"
         className="text-4xl md:text-6xl lg:text-7xl font-semibold text-white tracking-tight w-full text-left"
         delay={0.2}
         animateOnMount={true}
       />
       <ScrollRevealText
-        text="strategic engineering"
+        text="regional execution"
         className="text-4xl md:text-6xl lg:text-7xl font-semibold text-zinc-300 tracking-tight w-full text-left"
         delay={0.3}
         animateOnMount={true}
       />
       <ScrollRevealText
-        text="Stebup develops custom software architectures, analytics infrastructure, and specialized operational capability for growth-stage companies and institutions across the Gulf."
+        text="Stebup builds custom software, data platforms, and financial systems—and supports staffing, advisory, and logistics operations across the Gulf."
         className="max-w-2xl text-base md:text-lg mt-6 text-zinc-400 font-normal tracking-normal leading-relaxed text-left"
         delay={0.5}
         animateOnMount={true}
@@ -246,7 +241,7 @@ export const ProductCard = ({
             {product.title}
           </h2>
           <span className="text-[11px] font-mono text-zinc-400 opacity-0 group-hover/product:opacity-100 transition-opacity duration-200">
-            VIEW →
+            View →
           </span>
         </div>
       </motion.div>

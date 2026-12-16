@@ -116,7 +116,7 @@ const ServicesContent = () => {
             Our Expertise <ArrowRight size={16} />
           </h3>
           <p className="text-sm text-white/70 mb-4">
-            Comprehensive solutions tailored to drive your business forward in the digital age.
+            Engineering, advisory, staffing, and operations built for enterprise teams.
           </p>
         </div>
 
@@ -127,7 +127,7 @@ const ServicesContent = () => {
           href="#/contact"
           className="relative z-10 text-xs font-semibold uppercase tracking-wider text-white hover:underline mt-auto flex items-center gap-1"
         >
-          Schedule a Consultation <ChevronRight size={14} />
+          Book a consultation <ChevronRight size={14} />
         </a>
       </div>
 

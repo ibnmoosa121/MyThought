@@ -46,7 +46,7 @@ export const AIAnalyticsTechStack = () => {
                     <div className="inline-flex items-center justify-center gap-2 text-indigo-400 mb-3">
                         <Terminal size={14} />
                         <span className="text-xs font-mono">
-                            01 // System architecture
+                            01 · System architecture
                         </span>
                     </div>
 

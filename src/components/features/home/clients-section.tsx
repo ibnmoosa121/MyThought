@@ -71,11 +71,6 @@ const ClientsSection: React.FC = () => {
       <div className="container mx-auto px-6 md:px-12">
         {/* Header */}
         <div className="text-center mb-12 md:mb-16 max-w-2xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-zinc-400 mb-4 tracking-wide">
-            <span>CLIENT NETWORK</span>
-            <span className="text-zinc-600">//</span>
-            <span>REGIONAL SECTOR LEADERS</span>
-          </div>
           <div className="flex flex-col items-center justify-center mb-4">
             <ScrollRevealText
               text="Selected client engagements"
@@ -83,7 +78,7 @@ const ClientsSection: React.FC = () => {
             />
           </div>
           <ScrollRevealText
-            text="Institutions, conglomerates, and high-growth ventures we support across Saudi Arabia and the GCC."
+            text="Enterprises, institutions, and growing companies we support across Saudi Arabia and the GCC."
             className="text-base text-zinc-400 leading-relaxed"
             delay={0.2}
           />

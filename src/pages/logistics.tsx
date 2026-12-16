@@ -82,7 +82,7 @@ const LogisticsPage = () => {
             {/* CTA Section */}
             <div className="py-24 md:py-32 text-center px-6 relative z-10 bg-zinc-950 border-t border-white/10">
                 <h2 className="text-3xl md:text-5xl font-semibold mb-4 text-white tracking-tight">
-                    Ready to streamline your supply chain
+                    Plan your shipping corridor
                 </h2>
                 <p className="text-base md:text-lg text-zinc-400 mb-10 max-w-xl mx-auto leading-relaxed">
                     Share your corridor, volume, and timeline to receive a tailored logistics plan within 24 hours.

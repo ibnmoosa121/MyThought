@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import { WavyBackground } from "../../ui/wavy-background";
-import { Sparkles } from "lucide-react";
 import DecryptedText from "../../ui/decrypted-text";
 import { Spotlight } from "../../ui/spotlight";
 
@@ -22,27 +21,11 @@ export const AboutHero = () => {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8 }}
                 >
-                    <motion.div
-                        initial={{ opacity: 0, scale: 0.8 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-white text-xs font-black uppercase tracking-[0.3em] mb-12 cursor-default select-none"
-                    >
-                        <Sparkles size={14} className="text-zinc-400 animate-pulse" />
-                        <DecryptedText 
-                            text="Our Identity" 
-                            animateOn="hover" 
-                            speed={50} 
-                            maxIterations={10} 
-                            className="font-black"
-                            encryptedClassName="text-zinc-500 font-mono"
-                        />
-                    </motion.div>
-
                     <h1 className="text-6xl md:text-9xl lg:text-[12rem] font-black text-white leading-[0.8] tracking-[-0.05em] uppercase italic mb-8">
-                        The{" "}
+                        About{" "}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-zinc-400 to-white inline-block">
                             <DecryptedText
-                                text="Genesis"
+                                text="Stebup"
                                 animateOn="view"
                                 speed={40}
                                 maxIterations={12}
@@ -53,8 +36,8 @@ export const AboutHero = () => {
                     </h1>
 
                     <p className="text-zinc-400 text-lg md:text-2xl font-medium max-w-3xl mx-auto leading-relaxed mb-12">
-                        Pioneering the intersection of <span className="text-white">human intuition</span> and <span className="text-white">technological evolution</span>.
-                        We don't just build systems; we architect the future.
+                        We build <span className="text-white">production software</span> and run <span className="text-white">regional operations</span>{" "}
+                        for companies expanding across the Gulf.
                     </p>
                 </motion.div>
             </div>
@@ -68,7 +51,7 @@ export const AboutHero = () => {
                 <div className="w-px h-12 bg-gradient-to-b from-white to-transparent" />
                 <span className="text-[10px] font-black uppercase tracking-widest text-white/20 group-hover:text-white/60 transition-colors">
                     <DecryptedText
-                        text="The Story Begins"
+                        text="Scroll to read"
                         animateOn="hover"
                         speed={50}
                         maxIterations={8}

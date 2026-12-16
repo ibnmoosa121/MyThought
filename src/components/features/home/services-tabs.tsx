@@ -8,9 +8,9 @@ import { prefetchPage } from "../../../lib/prefetch";
 const services = [
   {
     id: 'software',
-    tagline: 'Engineering Scalable Solutions',
+    tagline: 'Custom Software Engineering',
     label: 'Software & Technology',
-    description: 'We drive digital transformation with innovative software solutions, empowering organizations with cutting-edge technology and seamless integration. From concept to implementation, we develop efficient software that unlocks new opportunities and unleashes your business\'s full potential.',
+    description: 'We design and build production software—from internal enterprise tools to customer-facing web, mobile, and cloud platforms. Every system is engineered for maintainability, clear ownership, and reliable day-to-day operations.',
     image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=75&w=800&auto=format&fit=crop',
     theme: {
       text: 'text-blue-500',
@@ -25,25 +25,25 @@ const services = [
       {
         icon: Code2,
         title: 'New Project Development',
-        text: 'Develop a new software product or service, ranging from mobile apps to complex cloud-based systems.'
+        text: 'Build a new software product from scratch, from mobile apps to multi-service cloud platforms.'
       },
       {
         icon: RefreshCw,
         title: 'Legacy System Overhaul',
-        text: 'Modernize outdated legacy systems that are inefficient, costly, and don\'t meet current business requirements.'
+        text: 'Replace or refactor aging systems that slow down teams, raise maintenance costs, or block new features.'
       },
       {
         icon: Settings,
         title: 'System Optimization',
-        text: 'Develop integrations and APIs, bridging the gap between multiple disjointed systems for a more efficient operation.'
+        text: 'Connect existing databases, ERPs, and third-party tools through reliable APIs and automated workflows.'
       }
     ]
   },
   {
     id: 'consultancy',
-    tagline: 'Driving Strategic Growth',
+    tagline: 'Market Entry & Operations',
     label: 'Consultancy & Strategy',
-    description: 'Our expert consultants provide strategic guidance to navigate complex business challenges. We analyze your current operations and provide actionable insights to optimize performance and drive sustainable growth.',
+    description: 'Our advisors work with leadership teams on regional expansion, regulatory alignment, and practical operational improvements backed by clear execution plans.',
     image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?q=75&w=800&auto=format&fit=crop',
     theme: {
       text: 'text-emerald-500',
@@ -58,25 +58,25 @@ const services = [
       {
         icon: Lightbulb,
         title: 'Strategic Planning',
-        text: 'Define your long-term vision and roadmap. We help you identify opportunities and align your resources for success.'
+        text: 'Define practical multi-year roadmaps, market priorities, and resource allocation.'
       },
       {
         icon: Users,
         title: 'Process Optimization',
-        text: 'Streamline your operations to reduce costs and improve efficiency. We identify bottlenecks and implement lean methodologies.'
+        text: 'Audit current workflows, remove bottlenecks, and lower operating overhead.'
       },
       {
         icon: Briefcase,
-        title: 'Digital Transformation',
-        text: 'Guide your organization through the adoption of digital technologies to fundamentally change how you operate and deliver value.'
+        title: 'Digital Modernization',
+        text: 'Adopt the right internal tools and reporting systems to improve how your teams operate day to day.'
       }
     ]
   },
   {
     id: 'talent',
-    tagline: 'Connecting Top Talent',
+    tagline: 'Workforce & Technical Staffing',
     label: 'Talent & Staffing',
-    description: 'We connect you with top-tier talent to build high-performing teams. Whether you need temporary staffing or permanent placements, we find the right people with the right skills to fit your culture.',
+    description: 'We recruit and place vetted technical specialists, field fleets, and operational staff—handling contract staffing, permanent hires, and local compliance.',
     image: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=75&w=800&auto=format&fit=crop',
     theme: {
       text: 'text-zinc-300',
@@ -91,25 +91,25 @@ const services = [
       {
         icon: Users,
         title: 'Executive Search',
-        text: 'Find visionary leaders to drive your company forward. We specialize in identifying and attracting C-suite executives.'
+        text: 'Identify and recruit experienced C-suite and senior leadership for regional expansion.'
       },
       {
         icon: Briefcase,
         title: 'Team Augmentation',
-        text: 'Scale your team quickly with skilled professionals. We provide flexible staffing solutions to meet your project demands.'
+        text: 'Add vetted engineers, coordinators, or field teams quickly to meet project timelines.'
       },
       {
         icon: Monitor,
         title: 'Technical Recruiting',
-        text: 'Source specialized technical talent. From developers to data scientists, we find the experts you need to innovate.'
+        text: 'Source software developers, data engineers, and project managers matched to your stack.'
       }
     ]
   },
   {
     id: 'design',
-    tagline: 'Crafting Visual Impact',
+    tagline: 'Product & Brand Design',
     label: 'Design & Creative',
-    description: 'We craft compelling visual experiences that resonate with your audience. Our design team combines creativity with user-centric principles to build brands that stand out and products that people love.',
+    description: 'We design clear product interfaces, cohesive brand systems, and visual assets grounded in usability research and real customer workflows.',
     image: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?q=75&w=800&auto=format&fit=crop',
     theme: {
       text: 'text-pink-500',
@@ -124,25 +124,25 @@ const services = [
       {
         icon: Monitor,
         title: 'UI/UX Design',
-        text: 'Create intuitive and engaging user interfaces. We focus on user research and testing to ensure a seamless experience.'
+        text: 'Design usable web and mobile interfaces backed by user research, wireframes, and usability testing.'
       },
       {
         icon: Lightbulb,
         title: 'Brand Identity',
-        text: 'Build a strong and memorable brand. We develop logos, color palettes, and brand guidelines that reflect your values.'
+        text: 'Develop logos, typography, color systems, and practical brand guidelines your team can apply consistently.'
       },
       {
         icon: Rocket,
-        title: 'Visual Storytelling',
-        text: 'Communicate your message effectively through visuals. We create graphics, illustrations, and videos that captivate.'
+        title: 'Visual Production',
+        text: 'Produce clear product graphics, illustrations, and campaign assets across digital channels.'
       }
     ]
   },
   {
     id: 'ventures',
-    tagline: 'Building Future Leaders',
+    tagline: 'Co-Building & Early Capital',
     label: 'Ventures & Innovation',
-    description: 'We partner with visionary founders to build the next generation of industry-leading companies. Our venture arm provides capital, mentorship, and operational support to turn bold ideas into reality.',
+    description: 'We partner with early-stage founders by combining pre-seed and seed capital, dedicated product engineering, and commercial distribution support.',
     image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=75&w=800&auto=format&fit=crop',
     theme: {
       text: 'text-amber-500',
@@ -157,25 +157,25 @@ const services = [
       {
         icon: Rocket,
         title: 'Startup Incubation',
-        text: 'Nurture early-stage startups. We provide the resources and guidance needed to validate ideas and build an MVP.'
+        text: 'Work alongside founders to validate market demand, build an initial product, and land first customers.'
       },
       {
         icon: Users,
-        title: 'Growth Acceleration',
-        text: 'Scale your business rapidly. We offer strategic support and access to our network of partners and investors.'
+        title: 'Growth Support',
+        text: 'Support expanding startups with commercial introductions, operational structure, and investor access.'
       },
       {
         icon: Box,
-        title: 'Corporate Innovation',
-        text: 'Drive innovation within established enterprises. We help you create internal startups and explore new business models.'
+        title: 'Corporate Ventures',
+        text: 'Help established companies scope, build, and launch new internal products and business lines.'
       }
     ]
   },
   {
     id: 'fintech',
-    tagline: 'Innovating Financial Systems',
+    tagline: 'Payments & Financial Systems',
     label: 'FinTech & Banking',
-    description: 'We build secure and scalable financial technology solutions. From payment gateways to blockchain applications, we help you navigate the future of finance.',
+    description: 'We engineer compliant payment gateways, accounting ledgers, and financial monitoring tools built for regulated institutions and merchants.',
     image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?q=75&w=800&auto=format&fit=crop',
     theme: {
       text: 'text-teal-500',
@@ -190,25 +190,25 @@ const services = [
       {
         icon: Landmark,
         title: 'Digital Payments',
-        text: 'Integrate seamless payment orchestrations and secure transaction gateways.'
+        text: 'Integrate multi-gateway payment routing, checkout flows, and compliant transaction processing.'
       },
       {
         icon: Wallet,
-        title: 'Blockchain Solutions',
-        text: 'Architect decentralized applications and automated smart contracts.'
+        title: 'Distributed Ledgers',
+        text: 'Build auditable ledger architectures and automated settlement workflows.'
       },
       {
         icon: BarChart3,
         title: 'Financial Analytics',
-        text: 'Build real-time visualization dashboards and ML-powered risk assessments.'
+        text: 'Build real-time reporting dashboards, reconciliation monitors, and transaction risk scoring.'
       }
     ]
   },
   {
     id: 'ai-analytics',
-    tagline: 'Powering Intelligent Decisions',
+    tagline: 'Applied ML & Data Platforms',
     label: 'AI & Data Analytics',
-    description: 'We harness the power of artificial intelligence and advanced analytics to transform raw data into intelligent outcomes. Our solutions enable predictive insights, process automation, and data-driven strategies that keep your business ahead of the curve.',
+    description: 'We build data warehouses, machine learning models, and document automation tools that turn operational records into reliable reporting and workflows.',
     image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?q=75&w=800&auto=format&fit=crop',
     theme: {
       text: 'text-indigo-500',
@@ -223,25 +223,25 @@ const services = [
       {
         icon: Brain,
         title: 'Machine Learning',
-        text: 'Deploy custom ML models for prediction, classification, and automation tailored to your unique business needs.'
+        text: 'Train and deploy custom forecasting, classification, and anomaly detection models on your operational data.'
       },
       {
         icon: Database,
         title: 'Data Engineering',
-        text: 'Build robust data pipelines and lakehouses that scale, ensuring your data is clean, accessible, and ready for analysis.'
+        text: 'Build clean ETL pipelines and cloud data warehouses so teams work from accurate, governed data.'
       },
       {
         icon: Cpu,
         title: 'Applied AI',
-        text: 'Integrate Large Language Models and computer vision into your existing workflows to enhance productivity and user experience.'
+        text: 'Integrate language models and computer vision into document review, search, and support workflows.'
       }
     ]
   },
   {
     id: 'logistics',
-    tagline: 'Precision Logistics & Fleet',
+    tagline: 'Freight & Fleet Operations',
     label: 'Logistics & Fleet',
-    description: 'We orchestrate complex supply chains with absolute precision. From international freight forwarding to last-mile delivery, our logistics solutions are engineered for speed, reliability, and full transparency.',
+    description: 'We manage international freight forwarding, customs clearance, and local fleet delivery with clear tracking across every leg of the shipment.',
     image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=75&w=800&auto=format&fit=crop',
     theme: {
       text: 'text-cyan-500',
@@ -256,17 +256,17 @@ const services = [
       {
         icon: Truck,
         title: 'Freight Forwarding',
-        text: 'Streamline international shipping via air, sea, and land with integrated customs clearance and real-time tracking.'
+        text: 'Coordinate air, sea, and land freight with managed customs clearance and milestone tracking.'
       },
       {
         icon: Box,
         title: 'Last-Mile Delivery',
-        text: 'Deploy high-speed local fulfillment and fleet management systems optimized for the Middle East market.'
+        text: 'Run local fulfillment and fleet dispatch operations tailored for the Middle East market.'
       },
       {
         icon: Settings,
-        title: 'Supply Chain Optimization',
-        text: 'Engineer advanced analytics and automated workflows to reduce lead times and operational overhead.'
+        title: 'Supply Chain Reporting',
+        text: 'Use shipment telemetry and automated alerts to shorten transit times and cut handling overhead.'
       }
     ]
   }
@@ -298,12 +298,9 @@ export default function ServicesTabs() {
 
       <div className="container mx-auto px-6 relative z-10">
         <div className="mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/5 border border-white/10 text-xs font-mono text-zinc-400 mb-3 tracking-wide">
-            <span>CORE CAPABILITIES</span>
-          </div>
           <div className="flex justify-center lg:justify-start">
             <ScrollRevealText
-              text="Specialized service practices"
+              text="Our service practices"
               className="text-3xl md:text-5xl font-semibold tracking-tight text-white mb-2"
             />
           </div>

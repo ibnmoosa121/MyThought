@@ -141,13 +141,6 @@ export const ConsultancyHero = () => {
 
             <div className="relative z-20 container mx-auto px-4 md:px-6 h-full flex flex-col justify-between py-12">
                 <div className="max-w-4xl mt-12 md:mt-0">
-                    <motion.div
-                        initial={{ opacity: 0, x: -20 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/5 border border-[#10B981]/30 text-[#10B981] text-xs font-mono mb-5 backdrop-blur-sm"
-                    >
-                        Regional Advisory
-                    </motion.div>
                     <motion.h1
                         initial={{ opacity: 0, y: 16 }}
                         animate={{ opacity: 1, y: 0 }}

@@ -121,7 +121,7 @@ export const FintechTestimonials = () => {
                 <div className="max-w-3xl">
                     <span className="flex items-center gap-2 text-teal-400 font-mono text-xs mb-3">
                         <span className="w-1.5 h-1.5 rounded-full bg-teal-400" />
-                        03 // Settlement architecture
+                        03 · Settlement architecture
                     </span>
                     <h2 id="fintech-velocity-title" className="text-3xl md:text-5xl font-semibold text-white tracking-tight leading-tight">
                         Multi-currency{" "}

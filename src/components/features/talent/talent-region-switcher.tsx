@@ -24,8 +24,8 @@ const REGIONS = [
         label: "UAE",
         tagline: "GCC Logistics & Hospitality",
         highlight: {
-            title: "Last-Mile Excellence",
-            desc: "Staffing major logistics hubs in JAFZA and scaling hospitality teams for Dubai's premier hotel and retail operators.",
+            title: "Last-Mile Operations",
+            desc: "Staffing major logistics hubs in JAFZA and scaling hospitality teams for Dubai's hotel and retail operators.",
             stat: "GCC Hub",
             icon: Building2
         },
@@ -73,7 +73,7 @@ export const TalentRegionSwitcher = () => {
                     className="flex flex-col items-center mb-14"
                 >
                     <span className="text-zinc-500 font-mono text-xs mb-3">
-                        03 // Regional presence
+                        03 · Regional presence
                     </span>
                     <h2 className="text-3xl md:text-5xl font-semibold text-zinc-950 tracking-tight leading-tight text-center">
                         Regional{" "}

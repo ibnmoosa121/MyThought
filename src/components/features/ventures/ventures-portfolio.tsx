@@ -48,7 +48,7 @@ export const VenturesPortfolio = () => {
             <div className="container mx-auto px-6 max-w-7xl relative z-10">
                 <div className="max-w-3xl mb-14 md:mb-16">
                     <span className="text-amber-500 font-mono text-xs mb-3 block">
-                        01 // Venture capabilities
+                        01 · Venture capabilities
                     </span>
                     <h2 className="text-3xl md:text-5xl font-semibold text-white tracking-tight leading-tight">
                         Studio &amp; investment{" "}

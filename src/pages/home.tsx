@@ -17,7 +17,7 @@ import ContactForm from "../components/features/contact/contact-form"
 // Product data for the hero parallax
 const products = [
   {
-    title: "AI-Powered Solutions",
+    title: "Applied AI Systems",
     link: "#/ai-analytics",
     thumbnail: "https://images.unsplash.com/photo-1534723328310-e82dad3ee43f?q=75&w=600&auto=format&fit=crop"
   },
@@ -101,7 +101,7 @@ const products = [
 // Main content component with hero section only
 export const MainContent = () => {
   useEffect(() => {
-    document.title = "Stebup | Elite Digital Studio & Consultancy"
+    document.title = "Stebup | Software, Advisory & Operations"
   }, [])
 
   return (
